@@ -4,7 +4,7 @@ const list=document.getElementById("task-list");
 
 addBtn.addEventListener("click",()=>{
     const textinput=input.value.trim();
-    if(textinput===" ") return;
+    if(textinput==="") return;
 
     const li=document.createElement("li");
     li.textContent=textinput;
