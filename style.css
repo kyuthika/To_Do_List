@@ -1,0 +1,78 @@
+body{
+    margin:0;
+    padding:0;
+    background:linear-gradient(135deg, #89f7fe, #66a6ff);
+}
+
+h2{
+    text-align: center;
+}
+.div2{
+    text-align:center;
+}
+.div2 input{
+
+    border-radius: 6px;
+    width:300px;
+    height:15px;
+    border: 2px solid black;
+    padding: 10px ;
+    font-size: 16px;
+}
+.div2 button{
+    border-radius:6px;
+    width:60px;
+    height:40px;
+    border: 2px solid black;
+    padding: 10px ;
+    font-size: 16px;
+}
+ul{
+    margin-left: 90px;
+    margin-top:30px;
+}
+ul li {
+  position: relative;
+  padding-left: 30px; /* space for the icon */
+  margin-bottom: 20px; /* spacing between tasks */
+  list-style: none; /* remove default bullets */
+  font-size: 17px;
+}
+
+ul li::before {
+  content: "";
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  top: 2px;
+  left: 0;
+  border-radius: 50% ;
+  background-color:white;
+  border:1.4px solid black;
+  background-image: url('image/unchecked.png'); /* your round icon */
+  background-size: cover;
+  background-position: center;
+}
+
+ul li.completed{
+    text-decoration: line-through;
+}
+
+ul li.completed::before{
+    background-color: #34495e ;
+}
+
+ul li.completed::after{
+  content: '';
+  position: absolute;
+  width: 5px; /* Adjust tick width */
+  height: 10px; /* Adjust tick height */
+  border: solid #1abc9c; /* Example color for the tick */
+  border-width: 0px 3px 3px 0; /* Creates the L-shape */
+  transform: rotate(45deg); /* Rotates to form a tick */
+  /* Adjust left and top for precise positioning if needed */
+  left: 6px; 
+  top: 3px; 
+  
+}
+
